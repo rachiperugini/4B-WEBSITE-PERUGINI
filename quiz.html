@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Rachele Perugini">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Ed. Civica</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+    <div id="navbar">
+        <a href="index.html">Home</a> | 
+        <a href="game.html">Gioca a Tris</a> | 
+        <a href="history.html">Storia del Tris</a> | 
+        <a href="quiz.html" id="p-attiva">Quiz Ed. Civica</a>
+    </div>
+
+    <h1>Quiz di Educazione Civica</h1>
+    <h2>Gaming e Gioco d'Azzardo Patologico (GAP)</h2>
+    
+    <img src="image/lorenzo-herrera-p0j-mE6mGo4-unsplash.jpg" alt="Copertina Quiz" style="width: 50%;">
+
+    <hr>
+
+    <div id="blocco-quiz">
+        
+        <div id="schermata-inizio">
+            <h3>Verifica le tue competenze!</h3>
+            <p>Il quiz è composto da 10 domande a risposta multipla</p>
+            <button onclick="iniziaQuiz()" class="bottone-principale">Inizia il Quiz</button>
+        </div>
+
+        <div id="area-domande" style="display: none;">
+            <h3 id="numero-domanda">Domanda 1</h3>
+            <p id="testo-domanda">Testo della domanda...</p>
+            
+            <div id="contenitore-opzioni"></div>
+
+            <br>
+            <button id="bottone-invia" onclick="controllaRisposta()" class="bottone-principale">Conferma Risposta</button>
+            <button id="bottone-prossima" onclick="prossimaDomanda()" class="bottone-principale" style="display: none;">Prossima Domanda</button>
+            
+            <p id="messaggio-feedback" style="font-weight: bold; margin-top: 15px;"></p>
+        </div>
+
+        <div id="schermata-risultato" style="display: none;">
+            <h3>Quiz Terminato!</h3>
+            <p id="punteggio-finale">Hai totalizzato: 0 su 10</p>
+            <button onclick="ricominciaQuiz()" class="bottone-principale">Riprova</button>
+        </div>
+
+    </div>
+
+    <br><br>
+    <hr>
+
+    <div id="footer">
+            Progetto di <a href="mailto:rachele.perugini@salesiani.novara.it" id="footera">Rachele Perugini</a>
+            <h4>Salesiani San Lorenzo, Via Baluardo la Marmora 14, 2025/2026, 4B</h4>
+            <h4><a href="www.salesianinovara.it" id="footera">Salesiani</a></h4>
+        </div>
+
+    <script src="js/quiz.js"></script>
+</body>
+</html>

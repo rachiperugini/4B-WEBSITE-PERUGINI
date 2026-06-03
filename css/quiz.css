@@ -1,0 +1,28 @@
+
+#blocco-quiz {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 6px;
+}
+
+.bottone-principale {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.bottone-principale:hover {
+    background-color: #0056b3;
+}
+
+#contenitore-opzioni div {
+    font-size: 17px;
+    padding: 5px;
+}

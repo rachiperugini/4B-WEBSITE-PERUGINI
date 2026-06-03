@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Rachele Perugini">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gioca a Tris</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+<div id="navbar">
+<a href="index.html">Home</a> |
+<a href="game.html" id="p-attiva">Gioca a Tris</a> |
+<a href="history.html">Storia del Tris</a> |
+<a href="quiz.html">Quiz Ed. Civica</a>
+</div>
+
+<h1>Il Gioco del Tris</h1>
+<h2 id="messaggio-turno">Caricamento gioco...</h2>
+
+<img src="image/torben-gettermann-m-8XCe_CnFs-unsplash.jpg" alt="Copertina Tris" style="width: 50%;">
+
+<hr>
+
+<div class="container">
+<div class="square">
+<div class="row">
+<button id="cell-0-0" class="cell" onclick="setSymbol(0, 0)"></button>
+<button id="cell-0-1" class="cell" onclick="setSymbol(0, 1)"></button>
+<button id="cell-0-2" class="cell" onclick="setSymbol(0, 2)"></button>
+</div>
+<div class="row">
+<button id="cell-1-0" class="cell" onclick="setSymbol(1, 0)"></button>
+<button id="cell-1-1" class="cell" onclick="setSymbol(1, 1)"></button>
+<button id="cell-1-2" class="cell" onclick="setSymbol(1, 2)"></button>
+</div>
+<div class="row">
+<button id="cell-2-0" class="cell" onclick="setSymbol(2, 0)"></button>
+<button id="cell-2-1" class="cell" onclick="setSymbol(2, 1)"></button>
+<button id="cell-2-2" class="cell" onclick="setSymbol(2, 2)"></button>
+</div>
+</div>
+</div>
+
+<div style="text-align: center; margin-top: 20px;">
+<button id="btn-reset" onclick="inizializzaGioco()" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">Gioca Ancora</button>
+</div>
+
+<br><br>
+<hr>
+<div id="footer">
+Progetto di <a href="mailto:rachele.perugini@salesiani.novara.it" id="footera">Rachele Perugini</a>
+<h4>Salesiani San Lorenzo, Via Baluardo la Marmora 14, 2025/2026, 4B</h4>
+<h4><a href="https://www.salesianinovara.it" id="footera" target="_blank">Salesiani</a></h4>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
